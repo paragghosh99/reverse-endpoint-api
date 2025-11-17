@@ -1,0 +1,4 @@
+node_modules\n.env\n
+venv/
+node_modules/
+.env
